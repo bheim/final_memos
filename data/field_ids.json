@@ -1,0 +1,34 @@
+{
+  "Computer Science": {
+    "openalex_id": "https://openalex.org/fields/17",
+    "numeric_id": "17"
+  },
+  "Business, Management and Accounting": {
+    "openalex_id": "https://openalex.org/fields/14",
+    "numeric_id": "14"
+  },
+  "Psychology": {
+    "openalex_id": "https://openalex.org/fields/32",
+    "numeric_id": "32"
+  },
+  "Agricultural and Biological Sciences": {
+    "openalex_id": "https://openalex.org/fields/11",
+    "numeric_id": "11"
+  },
+  "Chemistry": {
+    "openalex_id": "https://openalex.org/fields/16",
+    "numeric_id": "16"
+  },
+  "Arts and Humanities": {
+    "openalex_id": "https://openalex.org/fields/12",
+    "numeric_id": "12"
+  },
+  "Physics and Astronomy": {
+    "openalex_id": "https://openalex.org/fields/31",
+    "numeric_id": "31"
+  },
+  "Mathematics": {
+    "openalex_id": "https://openalex.org/fields/26",
+    "numeric_id": "26"
+  }
+}
